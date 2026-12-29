@@ -1,0 +1,12 @@
+[
+  {
+    "file": "public/assets/characters/CesiumMan.glb",
+    "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Models/tree/master/2.0/CesiumMan",
+    "downloadUrl": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Models/master/2.0/CesiumMan/glTF-Binary/CesiumMan.glb",
+    "author": "Cesium (donated to Khronos glTF Sample Models)",
+    "license": "CC-BY-4.0",
+    "licenseFile": "CC-BY-4.0.txt",
+    "creditText": "Cesium Man model and embedded animation by Cesium, CC BY 4.0. Source: https://github.com/KhronosGroup/glTF-Sample-Models/tree/master/2.0/CesiumMan . Animated presentation and added facial features by this project. No endorsement by Cesium is implied.",
+    "date": "2026-12-29"
+  }
+]

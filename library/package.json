@@ -1,0 +1,30 @@
+{
+  "name": "ldr-asset-library",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "studio": "remotion studio src/remotion.tsx --public-dir ./public",
+    "render": "remotion render src/remotion.tsx LibrarySceneStudy exports/library-scene-study-v02.mp4 --public-dir ./public --codec h264 --crf 20",
+    "analyze-voice": "node scripts/analyze-voice.mjs"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.4.2",
+    "@remotion/cli": "^4.0.392",
+    "@remotion/three": "^4.0.392",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "remotion": "^4.0.392",
+    "three": "^0.182.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@types/three": "^0.182.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.0"
+  }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+<defs>
+ <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#cfe8ed"/><stop offset="1" stop-color="#a8c4c6"/></linearGradient>
+ <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#b7ccca"/><stop offset="1" stop-color="#89a6a5"/></linearGradient>
+ <linearGradient id="coral" x2="0" y2="1"><stop stop-color="#ef978c"/><stop offset="1" stop-color="#c95f62"/></linearGradient>
+ <linearGradient id="navy" x2="0" y2="1"><stop stop-color="#3b6282"/><stop offset="1" stop-color="#1c3658"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="24"/></filter>
+ <filter id="soft"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="1080" height="1920" fill="url(#bg)"/><rect y="1240" width="1080" height="680" fill="url(#floor)"/>
+<g opacity=".55" fill="#f5ffff"><rect x="80" y="170" width="220" height="650" rx="34"/><rect x="340" y="170" width="220" height="650" rx="34"/><rect x="600" y="170" width="220" height="650" rx="34"/><rect x="860" y="170" width="140" height="650" rx="34"/></g>
+<rect x="705" y="330" width="255" height="100" rx="22" fill="#315a75"/><text x="832" y="395" fill="#e8f7f3" font-family="sans-serif" font-size="42" text-anchor="middle" font-weight="700">GATE 12</text>
+<ellipse cx="540" cy="1600" rx="430" ry="90" fill="#405e65" opacity=".3" filter="url(#shadow)"/>
+<!-- Ana --> <g transform="translate(260 390)"><ellipse cx="0" cy="1040" rx="176" ry="330" fill="url(#coral)"/><circle cx="0" cy="560" r="165" fill="#e8ad8e"/><path d="M-165 565 Q-195 235 0 205 Q190 235 165 600 L118 650 Q105 390 0 380 Q-105 390 -118 650Z" fill="#30272d"/><circle cx="-55" cy="565" r="15" fill="#33252a"/><circle cx="55" cy="565" r="15" fill="#33252a"/><path d="M-70 625 Q0 660 70 625" fill="none" stroke="#874b52" stroke-width="16" stroke-linecap="round"/><path d="M-115 850 Q0 790 115 850" fill="none" stroke="#e8ad8e" stroke-width="52" stroke-linecap="round"/><path d="M-95 760 Q-10 720 75 750" fill="none" stroke="#38252b" stroke-width="15" stroke-linecap="round"/><path d="M-75 625 Q-40 600 -8 610" fill="none" stroke="#38252b" stroke-width="12" stroke-linecap="round"/></g>
+<!-- Miguel --> <g transform="translate(710 420)"><ellipse cx="0" cy="1010" rx="190" ry="350" fill="url(#navy)"/><circle cx="0" cy="555" r="170" fill="#d99a7c"/><path d="M-168 555 Q-145 300 0 300 Q150 305 168 555 L115 520 Q80 390 0 402 Q-80 390 -115 520Z" fill="#282b35"/><circle cx="-58" cy="555" r="15" fill="#20202a"/><circle cx="58" cy="555" r="15" fill="#20202a"/><path d="M-58 635 Q0 675 58 635" fill="none" stroke="#78454b" stroke-width="16" stroke-linecap="round"/><path d="M-145 835 Q-210 760 -250 715" fill="none" stroke="#d99a7c" stroke-width="48" stroke-linecap="round"/><path d="M145 835 Q105 745 58 690" fill="none" stroke="#d99a7c" stroke-width="48" stroke-linecap="round"/><path d="M-80 615 Q-45 600 -10 612" fill="none" stroke="#33262b" stroke-width="12" stroke-linecap="round"/></g>
+<text x="540" y="1770" text-anchor="middle" font-family="sans-serif" font-size="38" fill="#23434d" font-weight="600">soft matte farewell • expressive two-shot</text>
+</svg>

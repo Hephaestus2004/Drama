@@ -1,0 +1,284 @@
+{
+  "fps": 30,
+  "sampleRate": 48000,
+  "durationFrames": 2087,
+  "duration": 69.567,
+  "audio": "final_audio.wav",
+  "model": "gemini-3.8-flash-tts",
+  "voices": {
+    "Ana": "Achernar",
+    "Miguel": "Achird"
+  },
+  "lines": [
+    {
+      "shot": 1,
+      "speaker": "Ana",
+      "text": "O, pag-uwi mo, ikaw magluluto ng sinigang, ha.",
+      "file": "voices/line_01.wav",
+      "startFrame": 20,
+      "endFrame": 126,
+      "start": 0.667,
+      "end": 4.2
+    },
+    {
+      "shot": 2,
+      "speaker": "Miguel",
+      "text": "Ako? Eh tubig nga, nasusunog ko.",
+      "file": "voices/line_02.wav",
+      "startFrame": 141,
+      "endFrame": 241,
+      "start": 4.7,
+      "end": 8.033
+    },
+    {
+      "shot": 3,
+      "speaker": "Ana",
+      "text": "Kaya nga mag-aral ka. May dalawang taon ka.",
+      "file": "voices/line_03.wav",
+      "startFrame": 256,
+      "endFrame": 428,
+      "start": 8.533,
+      "end": 14.267
+    },
+    {
+      "shot": 4,
+      "speaker": "Miguel",
+      "text": "Sige na nga. Basta hintayin mo 'ko.",
+      "file": "voices/line_04.wav",
+      "startFrame": 449,
+      "endFrame": 537,
+      "start": 14.967,
+      "end": 17.9
+    },
+    {
+      "shot": 5,
+      "speaker": "Miguel",
+      "text": "Love, tingnan mo! Sinigang!",
+      "file": "voices/line_05.wav",
+      "startFrame": 567,
+      "endFrame": 647,
+      "start": 18.9,
+      "end": 21.567
+    },
+    {
+      "shot": 6,
+      "speaker": "Ana",
+      "text": "Bakit kulay abo?",
+      "file": "voices/line_06.wav",
+      "startFrame": 662,
+      "endFrame": 707,
+      "start": 22.067,
+      "end": 23.567
+    },
+    {
+      "shot": 7,
+      "speaker": "Ana",
+      "text": "Tatawag daw ng alas-dose.",
+      "file": "voices/line_07.wav",
+      "startFrame": 734,
+      "endFrame": 787,
+      "start": 24.467,
+      "end": 26.233
+    },
+    {
+      "shot": 9,
+      "speaker": "Ana",
+      "text": "Kung pagod ka na, sabihin mo lang.",
+      "file": "voices/line_09.wav",
+      "startFrame": 913,
+      "endFrame": 1005,
+      "start": 30.433,
+      "end": 33.5
+    },
+    {
+      "shot": 10,
+      "speaker": "Miguel",
+      "text": "Hindi ako pagod sa'yo. Pagod lang ako.",
+      "file": "voices/line_10.wav",
+      "startFrame": 1032,
+      "endFrame": 1173,
+      "start": 34.4,
+      "end": 39.1
+    },
+    {
+      "shot": 11,
+      "speaker": "Ana",
+      "text": "Eh bakit parang ako na lang 'yung naghihintay?",
+      "file": "voices/line_11.wav",
+      "startFrame": 1209,
+      "endFrame": 1308,
+      "start": 40.3,
+      "end": 43.6
+    },
+    {
+      "shot": 12,
+      "speaker": "Miguel",
+      "text": "Konti na lang. Promise.",
+      "file": "voices/line_12.wav",
+      "startFrame": 1335,
+      "endFrame": 1396,
+      "start": 44.5,
+      "end": 46.533
+    },
+    {
+      "shot": 13,
+      "speaker": "Ana",
+      "text": "Ba't amoy sinigang?",
+      "file": "voices/line_13.wav",
+      "startFrame": 1435,
+      "endFrame": 1499,
+      "start": 47.833,
+      "end": 49.967
+    },
+    {
+      "shot": 14,
+      "speaker": "Miguel",
+      "text": "Sabi mo pag-uwi ko, eh.",
+      "file": "voices/line_14.wav",
+      "startFrame": 1520,
+      "endFrame": 1642,
+      "start": 50.667,
+      "end": 54.733
+    },
+    {
+      "shot": 15,
+      "speaker": "Ana",
+      "text": "Ang aga mo!",
+      "file": "voices/line_15.wav",
+      "startFrame": 1657,
+      "endFrame": 1782,
+      "start": 55.233,
+      "end": 59.4
+    },
+    {
+      "shot": 16,
+      "speaker": "Ana",
+      "text": "...Ang asim.",
+      "file": "voices/line_16.wav",
+      "startFrame": 1806,
+      "endFrame": 1934,
+      "start": 60.2,
+      "end": 64.467
+    },
+    {
+      "shot": 17,
+      "speaker": "Miguel",
+      "text": "Masanay ka na. Dito na 'ko.",
+      "file": "voices/line_17.wav",
+      "startFrame": 1949,
+      "endFrame": 2027,
+      "start": 64.967,
+      "end": 67.567
+    }
+  ],
+  "shots": [
+    {
+      "shot": 1,
+      "startFrame": 20,
+      "endFrame": 141
+    },
+    {
+      "shot": 2,
+      "startFrame": 141,
+      "endFrame": 256
+    },
+    {
+      "shot": 3,
+      "startFrame": 256,
+      "endFrame": 449
+    },
+    {
+      "shot": 4,
+      "startFrame": 449,
+      "endFrame": 567
+    },
+    {
+      "shot": 5,
+      "startFrame": 567,
+      "endFrame": 662
+    },
+    {
+      "shot": 6,
+      "startFrame": 662,
+      "endFrame": 734
+    },
+    {
+      "shot": 7,
+      "startFrame": 734,
+      "endFrame": 913
+    },
+    {
+      "shot": 8,
+      "startFrame": 805,
+      "endFrame": 898,
+      "setting": "His work site, night; silent overtime, buzzing phone in bag"
+    },
+    {
+      "shot": 9,
+      "startFrame": 913,
+      "endFrame": 1032
+    },
+    {
+      "shot": 10,
+      "startFrame": 1032,
+      "endFrame": 1209
+    },
+    {
+      "shot": 11,
+      "startFrame": 1209,
+      "endFrame": 1335
+    },
+    {
+      "shot": 12,
+      "startFrame": 1335,
+      "endFrame": 1435
+    },
+    {
+      "shot": 13,
+      "startFrame": 1435,
+      "endFrame": 1520
+    },
+    {
+      "shot": 14,
+      "startFrame": 1520,
+      "endFrame": 1657
+    },
+    {
+      "shot": 15,
+      "startFrame": 1657,
+      "endFrame": 1806
+    },
+    {
+      "shot": 16,
+      "startFrame": 1806,
+      "endFrame": 1949
+    },
+    {
+      "shot": 17,
+      "startFrame": 1949,
+      "endFrame": 2087
+    }
+  ],
+  "effects": [
+    {
+      "name": "airport_room_tone",
+      "start": 0,
+      "end": 17.9
+    },
+    {
+      "name": "phone_ring",
+      "start": 27.533,
+      "end": 28.733
+    },
+    {
+      "name": "boiling_pot",
+      "start": 47.833,
+      "end": 67.567
+    },
+    {
+      "name": "door",
+      "start": 47.382999999999996,
+      "end": 48.083
+    }
+  ]
+}

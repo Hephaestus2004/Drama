@@ -1,0 +1,6 @@
+gemini.env
+**/node_modules/
+**/__pycache__/
+*.py[cod]
+**/.cache/
+**/_frames_*/

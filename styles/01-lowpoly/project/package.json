@@ -1,0 +1,28 @@
+{
+  "name": "lowpoly-look-test",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "render:airport": "remotion still src/remotion.tsx AirportLookTest exports/look-test/airport.png --frame=45",
+    "render:call": "remotion still src/remotion.tsx CallLookTest exports/look-test/call.png --frame=45",
+    "render:crying": "remotion still src/remotion.tsx CryingCloseupLookTest exports/look-test/crying-close-up.png --frame=45",
+    "render:film": "remotion render src/remotion.tsx LowpolyFilm ../exports/final_v01.mp4 --public-dir ./public --codec h264 --crf 20 --audio-codec aac"
+  },
+  "dependencies": {
+    "@remotion/three": "^4.0.392",
+    "@remotion/cli": "^4.0.392",
+    "@react-three/fiber": "^9.4.2",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "remotion": "^4.0.392",
+    "three": "^0.182.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@types/three": "^0.182.0",
+    "typescript": "^5.9.3"
+  }
+}

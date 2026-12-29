@@ -1,0 +1,5 @@
+node_modules/
+dist/
+exports/
+public/assets/animations/mixamo/
+public/assets/characters/mixamo/
